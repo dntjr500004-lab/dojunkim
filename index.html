@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dojun Kim Korean</title>
+<meta property="og:title" content="Dojun Kim · 1:1 Korean Classes">
+<meta property="og:description" content="Friendly 1:1 Korean classes on Zoom, any level, $3 intro. Free Everyday Korean textbooks Lv.1 to Lv.4.">
+<meta name="description" content="1:1 Korean classes on Zoom with Dojun Kim. Any level, $3 intro session. Free Everyday Korean textbooks Lv.1 to Lv.4.">
+<!-- 사진 칸: class="ph" 요소 안의 글자를 지우고 <img src="파일" alt="설명"> 를 넣으면 칸 모양에 맞게 채워집니다 -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Zilla+Slab:wght@400;600&family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE friendly personal tutor site, calm and simple, close to the reference's structure
+   IDEA two-tone pages: cobalt blue bands at top and bottom, warm white and pale blue in between
+   PICTURE the teacher's photo in a soft rounded shape, offerings in ovals
+   COLOUR cobalt blue, warm white, pale blue tint, coral for small marks
+   TYPE Fraunces for headings, Zilla Slab for text, Gowun Batang for Korean
+   LAYOUT centred title, photo left and text right; two offerings side by side; everything stacks on a phone */
+:root{color-scheme:light;--ink:#22262e;--soft:#5b606b;--paper:#fbf7f0;--tint:#e7edf8;--blue:#2448a6;--blue2:#1b3a8c;--coral:#e8574a;--rule:rgba(34,38,46,.18)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 "Zilla Slab","Gowun Batang",Georgia,serif;overflow-x:clip}
+h1,h2,h3,h4{margin:0;font-family:"Fraunces","Gowun Batang",Georgia,serif;font-weight:500;line-height:1.12;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,52px)}
+h2{font-size:clamp(28px,3.4vw,40px)}
+h3{font-size:clamp(22px,2.2vw,28px)}
+h4{font-size:21px;font-weight:600}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+[hidden]{display:none!important}
+.band{padding:clamp(56px,8vw,96px) max(5vw,16px)}
+.in{max-width:1080px;margin:0 auto}
+.blue{background:var(--blue);color:#fff}
+.paper{background:var(--paper)}
+.tint{background:var(--tint)}
+.blue .small{color:rgba(255,255,255,.8)}
+.center{text-align:center}
+.small{font-size:15px;color:var(--soft)}
+.lead{margin-top:14px;max-width:38em}
+.center .lead{margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 28px;border-radius:15px;background:var(--blue);color:#fff;font:500 16px/1.25 "Zilla Slab",serif;text-decoration:none;text-align:center}
+.btn:hover{background:var(--blue2)}
+.blue .btn{background:#fff;color:var(--blue)}
+.blue .btn:hover{background:#e7edf8}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.ph{display:grid;place-items:center;background:rgba(36,72,166,.08);border:0;color:var(--soft);font:14px/1.4 "Gowun Batang",serif;text-align:center;padding:10px;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+.blue .ph{background:rgba(255,255,255,.14);color:rgba(255,255,255,.85)}
+
+/* header */
+.top{padding:22px max(5vw,16px);background:var(--blue);color:#fff}
+.top .in{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 24px}
+.logo{font:500 24px/1.2 "Fraunces",serif;letter-spacing:-.01em;text-decoration:none}
+.nav{display:flex;gap:24px;font-size:17px}
+.nav a{padding:8px 0;text-decoration:none}
+.nav a:hover,.nav a.cur{text-decoration:underline;text-underline-offset:6px}
+
+/* hand-drawn ring around page titles */
+.ring{position:relative;width:fit-content;margin:0 auto;padding:12px 36px;text-align:center}
+.ring svg{position:absolute;left:-8px;top:-4px;width:calc(100% + 16px);height:calc(100% + 8px);overflow:visible;pointer-events:none}
+.ring path{fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;vector-effect:non-scaling-stroke}
+
+/* photo + text */
+.duo{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:40px clamp(32px,6vw,80px);align-items:center;margin-top:clamp(36px,5vw,56px)}
+.blob{width:100%;max-width:360px;aspect-ratio:1;justify-self:center;border-radius:42% 46% 40% 44%/44% 40% 46% 42%}
+.oval{width:100%;max-width:420px;aspect-ratio:16/10;justify-self:center;border-radius:50%}
+.duo h4+h4{margin-top:14px}
+.duo p{margin-top:16px;max-width:34em}
+
+/* two offerings */
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px clamp(32px,6vw,80px);margin-top:44px}
+.offer{display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
+.offer p{max-width:24em}
+.offer .btn{margin-top:auto}
+
+/* start here */
+.start{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:36px clamp(32px,6vw,80px);align-items:center}
+.cover{width:100%;max-width:250px;aspect-ratio:3/4;justify-self:center;border-radius:6px 14px 14px 6px}
+.start p{margin-top:14px;max-width:32em}
+.start b{display:block;margin-top:16px}
+
+/* lessons */
+.split{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:40px clamp(32px,6vw,80px);align-items:center}
+.checks{display:grid;gap:18px;margin:28px 0 0;padding:0;list-style:none}
+.checks b{display:block}
+.checks b::before{content:"✓ ";color:var(--coral)}
+.shot{width:100%;aspect-ratio:4/3;border-radius:16px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:36px}
+.three>div{padding:26px;border-radius:18px;background:#fff}
+.three p{margin-top:8px}
+.note{margin-top:28px}
+.details{max-width:860px;margin:36px auto 0;border-top:1.5px solid var(--rule)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:4px 32px;padding:18px 0;border-bottom:1.5px solid var(--rule)}
+.row dt{font-weight:600}
+.row dd{margin:0}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,48px);margin:40px 0 0;padding:0;list-style:none}
+.num{display:grid;place-items:center;width:52px;height:52px;margin-bottom:14px;border-radius:50%;background:var(--blue);color:#fff;font:500 22px/1 "Fraunces",serif}
+.steps p{margin-top:8px}
+.go{display:inline-block;margin-top:12px;font-weight:600;text-underline-offset:4px}
+.faq{max-width:760px;margin:36px auto 0}
+details{border-bottom:1.5px solid var(--rule)}
+details:first-of-type{border-top:1.5px solid var(--rule)}
+summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:62px;padding:14px 0;font-weight:600;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:none;color:var(--coral);font:400 26px/1 "Fraunces",serif;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 20px;color:var(--soft)}
+
+/* textbooks */
+.books{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 28px;margin-top:44px}
+.bk{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
+.bk .cover{max-width:none;margin-bottom:10px}
+.bk .btn{min-height:46px;margin-top:auto;padding:10px 20px;font-size:15px}
+.bk h4{margin-bottom:8px}
+.all{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:48px}
+
+/* footer */
+.foot{padding:52px max(5vw,16px) 40px}
+.foot .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px 56px;align-items:start}
+.bye{margin-top:12px}
+.bye span{font-family:"Gowun Batang",serif;font-weight:700}
+.contact{display:grid;grid-template-columns:auto auto;gap:6px 20px;margin:0;font-size:16px}
+.contact dt{color:rgba(255,255,255,.75)}
+.contact dd{margin:0;font-weight:600}
+.contact a{text-underline-offset:4px}
+.copy{grid-column:1/-1;font-size:14px;color:rgba(255,255,255,.7)}
+
+@media (max-width:900px){
+.books{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:760px){
+.duo,.two,.start,.split,.three,.steps,.foot .in{grid-template-columns:minmax(0,1fr)}
+.row{grid-template-columns:minmax(0,1fr)}
+.blob{max-width:280px}
+.ring{padding:10px 22px}
+h1{font-size:30px}
+.btns .btn{flex:1 1 220px}
+}
+@media (prefers-reduced-motion:reduce){summary::after{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="in">
+    <a class="logo" href="#">Dojun Kim</a>
+    <nav class="nav" aria-label="Pages">
+      <a href="#lessons" data-to="lessons">Lessons</a>
+      <a href="#textbooks" data-to="textbooks">Textbooks</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HOME ============ -->
+<div data-view="home">
+  <section class="band blue" style="padding-top:clamp(24px,4vw,48px)">
+    <div class="in">
+      <div class="ring"><svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M52 3 C82 2 99 10 99 20 C99 31 78 38 49 38 C21 38 1 31 1 20 C1 10 20 4 57 5"/></svg>
+        <h1>Speak Korean<br>the way Koreans do.</h1>
+      </div>
+      <div class="duo">
+        <div class="ph blob"><!-- 프로필 사진 (1:1) --></div>
+        <div>
+          <h4>Hi, I'm Dojun!</h4>
+          <h4>I'm Korean, born and raised, and I make short videos about everyday Korean.</h4>
+          <p>In class, there's no pressure and no long grammar talk. You try to say what you want, and I help you say it the way Koreans do.</p>
+          <div class="btns">
+            <a class="btn" href="#lessons">See 1:1 Lessons</a>
+            <a class="btn" href="#textbooks">Get Free Textbooks</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band paper">
+    <div class="in">
+      <h2>Two ways to learn</h2>
+      <div class="two">
+        <div class="offer">
+          <div class="ph oval"><!-- 수업 사진 (16:10) --></div>
+          <h3>1:1 Korean Class</h3>
+          <p>Friendly 50-minute classes on Zoom. Any level, with English help when you need it.</p>
+          <a class="btn" href="#lessons">See how classes work</a>
+        </div>
+        <div class="offer">
+          <div class="ph oval"><!-- 교재 사진 (16:10) --></div>
+          <h3>Free Textbooks</h3>
+          <p>Four free PDF books, Lv.1 to Lv.4, each with matching 10-minute YouTube lessons.</p>
+          <a class="btn" href="#textbooks">Browse the free books</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band tint">
+    <div class="in start">
+      <div class="ph cover"><!-- Lv.1 표지 (3:4) --></div>
+      <div>
+        <h2>New to Korean? Start here.</h2>
+        <b>Hangul and your first sentences, free.</b>
+        <p>Download Lv.1 of Everyday Korean, then watch the YouTube lesson for each day and review it in the book.</p>
+        <div class="btns"><a class="btn" href="https://dojunkim.gumroad.com/l/everyday-korean-lv1">Get Lv.1 Free</a></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ LESSONS ============ -->
+<div data-view="lessons" hidden>
+  <section class="band blue" style="padding-top:clamp(24px,4vw,48px)">
+    <div class="in">
+      <div class="ring"><svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M52 3 C82 2 99 10 99 20 C99 31 78 38 49 38 C21 38 1 31 1 20 C1 10 20 4 57 5"/></svg>
+        <h1>1:1 Korean Class</h1>
+      </div>
+      <div class="duo">
+        <div class="ph oval"><!-- 수업 화면 사진 (16:10) --></div>
+        <div>
+          <h4>Want to speak Korean, not just study it?</h4>
+          <p>From your first Hangul letter to everyday conversation, each class matches where you are now. You talk about things you care about, and I show you how a Korean would say it.</p>
+          <p>Speak Korean from day one.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band paper">
+    <div class="in split">
+      <div>
+        <h2>How a class works</h2>
+        <ul class="checks">
+          <li><b>Talk (30 min)</b>We chat about your week, a show or anything you like.</li>
+          <li><b>Fix (15 min)</b>I show you how a Korean would say your sentences, and you try again.</li>
+          <li><b>Keep (5 min)</b>You leave with 3 useful expressions, and I email you the notes.</li>
+          <li><b>Slow, simple Korean</b>Answer however you can, even in broken Korean. Any word you miss shows up in the chat in English.</li>
+          <li><b>Mistakes are welcome</b>No pressure and no long grammar talk.</li>
+        </ul>
+      </div>
+      <div class="ph shot"><!-- 수업 노트 캡처 (4:3) --></div>
+    </div>
+  </section>
+
+  <section class="band tint">
+    <div class="in">
+      <h2 class="center">Any level is welcome</h2>
+      <div class="three">
+        <div><h4>Starting from zero</h4><p>Learn Hangul by saying real words, then your first phrases.</p></div>
+        <div><h4>Beginner</h4><p>One sentence pattern per class, used in your own words.</p></div>
+        <div><h4>Intermediate</h4><p>Your topics, with the endings Koreans really use.</p></div>
+      </div>
+      <p class="note center">Not sure about your level? We'll find out together in your intro session.</p>
+    </div>
+  </section>
+
+  <section class="band paper">
+    <div class="in">
+      <h2 class="center">Class details</h2>
+      <dl class="details">
+        <div class="row"><dt>Level</dt><dd>Any level, from complete beginner to intermediate</dd></div>
+        <div class="row"><dt>Format</dt><dd>1:1 online on Zoom</dd></div>
+        <div class="row"><dt>Price</dt><dd>Intro &amp; Orientation $3 (20 min)<br>1 class $30 (50 min)<br>4 classes $100, $25 a class, use within 6 weeks</dd></div>
+        <div class="row"><dt>Hours (KST)</dt><dd>Weekdays 8–10 pm, weekends 10 am–9 pm</dd></div>
+        <div class="row"><dt>After class</dt><dd>3 useful expressions and class notes by email</dd></div>
+      </dl>
+      <div class="btns" style="justify-content:center"><a class="btn" href="https://cal.com/dojunkim">Book a $3 Intro</a></div>
+    </div>
+  </section>
+
+  <section class="band tint">
+    <div class="in">
+      <h2 class="center">How to book</h2>
+      <ol class="steps">
+        <li><span class="num">1</span><h4>Pick a time</h4><p>My calendar shows your time zone. First, choose Intro &amp; Orientation: a relaxed chat to check your level and pick topics.</p><a class="go" href="https://cal.com/dojunkim">Open my calendar</a></li>
+        <li><span class="num">2</span><h4>Pay to confirm</h4><p>After you book, I'll message you a payment link. Wise and PayPal both work. Pay, then send me a screenshot and your class is confirmed.</p></li>
+        <li><span class="num">3</span><h4>Join the class</h4><p>Your Zoom link arrives by email right after booking.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band paper">
+    <div class="in">
+      <h2 class="center">FAQ</h2>
+      <div class="faq">
+        <details><summary>I'm a total beginner. Is that okay?</summary><p>Yes! We start from zero, and the chat explains everything in English.</p></details>
+        <details><summary>What if I don't understand?</summary><p>I'll slow down, use easier words and type the meaning in the chat. You can always ask in English.</p></details>
+        <details><summary>Can I choose what we talk about?</summary><p>Of course. Tell me when you book, or I'll bring a topic.</p></details>
+        <details><summary>What do I need?</summary><p>Zoom, a stable connection and a microphone. Camera on is nice, but it's up to you.</p></details>
+        <details><summary>Can I reschedule?</summary><p>Yes, for free up to 24 hours before class. After that, the class counts as used. If I cancel, you get it back.</p></details>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ TEXTBOOKS ============ -->
+<div data-view="textbooks" hidden>
+  <section class="band blue" style="padding-top:clamp(24px,4vw,48px)">
+    <div class="in center">
+      <div class="ring"><svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M52 3 C82 2 99 10 99 20 C99 31 78 38 49 38 C21 38 1 31 1 20 C1 10 20 4 57 5"/></svg>
+        <h1>Everyday Korean</h1>
+      </div>
+      <p class="lead">Four free PDF textbooks for self-study, written in English. Each YouTube lesson follows a day in the book, so you can watch and then review.</p>
+    </div>
+  </section>
+
+  <section class="band paper">
+    <div class="in">
+      <div class="books">
+        <div class="bk"><div class="ph cover"><!-- Lv.1 표지 (3:4) --></div><span class="small">Lv.1</span><h4>Hangul &amp; First Sentences</h4><a class="btn" href="https://dojunkim.gumroad.com/l/everyday-korean-lv1">Free PDF</a></div>
+        <div class="bk"><div class="ph cover"><!-- Lv.2 표지 (3:4) --></div><span class="small">Lv.2</span><h4>Everyday Expansion</h4><a class="btn" href="https://dojunkim.gumroad.com/l/everyday-korean-lv2">Free PDF</a></div>
+        <div class="bk"><div class="ph cover"><!-- Lv.3 표지 (3:4) --></div><span class="small">Lv.3</span><h4>Natural Conversation</h4><a class="btn" href="https://dojunkim.gumroad.com/l/everyday-korean-lv3">Free PDF</a></div>
+        <div class="bk"><div class="ph cover"><!-- Lv.4 표지 (3:4) --></div><span class="small">Lv.4</span><h4>Sounding Native</h4><a class="btn" href="https://dojunkim.gumroad.com/l/everyday-korean-lv4">Free PDF</a></div>
+      </div>
+      <div class="all">
+        <a class="btn" href="https://dojunkim.gumroad.com/l/everyday-korean-all">Download All Four</a>
+        <p class="small">Free on Gumroad: just enter $0.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band tint">
+    <div class="in two" style="margin-top:0">
+      <div class="offer">
+        <h3>YouTube lessons</h3>
+        <p>Full lessons, about 10 minutes each. Lv.1 Hangul, Lv.2 Patterns, Lv.3 Natural, Lv.4 Fluent. The book links are in every video's description.</p>
+        <a class="btn" href="https://www.youtube.com/@Dojun_Kim">Watch on YouTube</a>
+      </div>
+      <div class="offer">
+        <h3>A new expression every day</h3>
+        <p>Real phrases on Instagram, short and clear, easy to save and quick to learn.</p>
+        <a class="btn" href="https://www.instagram.com/dojunkimmm/">Follow on Instagram</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+</main>
+
+<footer class="foot blue">
+  <div class="in">
+    <div>
+      <a class="logo" href="#">Dojun Kim</a>
+      <p class="bye"><span>수업에서 만나요!</span> See you in class.</p>
+    </div>
+    <dl class="contact">
+      <dt>WhatsApp</dt><dd>@dojunkim</dd>
+      <dt>Telegram</dt><dd><a href="https://t.me/dojunkimmm">@dojunkimmm</a></dd>
+      <dt>YouTube</dt><dd><a href="https://www.youtube.com/@Dojun_Kim">@Dojun_Kim</a></dd>
+      <dt>Instagram</dt><dd><a href="https://www.instagram.com/dojunkimmm/">@dojunkimmm</a></dd>
+      <dt>TikTok</dt><dd>Send me a message</dd>
+    </dl>
+    <p class="copy">© 2026 Dojun Kim</p>
+  </div>
+</footer>
+
+<script>
+{
+  const views = [...document.querySelectorAll('[data-view]')];
+  const links = [...document.querySelectorAll('.nav a[data-to]')];
+  const show = () => {
+    const h = location.hash.slice(1);
+    const name = views.some(v => v.dataset.view === h) ? h : 'home';
+    views.forEach(v => { v.hidden = v.dataset.view !== name; });
+    links.forEach(a => a.classList.toggle('cur', a.dataset.to === name));
+    window.scrollTo(0, 0);
+  };
+  addEventListener('hashchange', show);
+  show();
+}
+</script>
+</body>
+</html>
