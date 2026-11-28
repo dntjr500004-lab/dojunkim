@@ -50,6 +50,10 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--coral);outline-off
 .ph img{width:100%;height:100%;object-fit:cover}
 .ph:has(img){padding:0;background:none}
 .ph.cover:has(img){box-shadow:8px 10px 0 rgba(20,30,70,.14)}
+.ph>a{display:block;width:100%;height:100%}
+.ph>a img{transition:transform .25s}
+.ph>a:hover img{transform:scale(1.04)}
+@media (prefers-reduced-motion:reduce){.ph>a img{transition:none}}
 .blue .ph{background:rgba(255,255,255,.14);color:rgba(255,255,255,.85)}
 
 /* header */
@@ -191,7 +195,7 @@ h1{font-size:30px}
           <a class="btn" href="#lessons">See how classes work</a>
         </div>
         <div class="offer">
-          <div class="ph oval"><img src="images/books-row.jpg" alt="The four Everyday Korean textbooks, Lv.1 to Lv.4" width="1008" height="630" loading="lazy"></div>
+          <div class="ph oval"><a href="#textbooks" aria-label="See all four free textbooks"><img src="images/books-row.jpg" alt="The four Everyday Korean textbooks, Lv.1 to Lv.4" width="1008" height="630" loading="lazy"></a></div>
           <h3>Free Textbooks</h3>
           <p>Four free PDF books, Lv.1 to Lv.4, each with matching 10-minute YouTube lessons.</p>
           <a class="btn" href="#textbooks">Browse the free books</a>
@@ -202,7 +206,7 @@ h1{font-size:30px}
 
   <section class="band tint">
     <div class="in start">
-      <div class="ph cover"><img src="images/lv1-free.jpg" alt="Everyday Korean Lv.1 cover with a Free sticker" width="600" height="800" loading="lazy"></div>
+      <div class="ph cover"><a href="https://dojunkim.gumroad.com/l/everyday-korean-lv1" aria-label="Download Everyday Korean Lv.1 free PDF"><img src="images/lv1-free.jpg" alt="Everyday Korean Lv.1 cover with a Free sticker" width="600" height="800" loading="lazy"></a></div>
       <div>
         <h2>New to Korean? Start here.</h2>
         <b>Hangul and your first sentences, free.</b>
@@ -312,10 +316,10 @@ h1{font-size:30px}
   <section class="band paper">
     <div class="in">
       <div class="books">
-        <div class="bk"><div class="ph cover"><img src="images/cover-lv1.jpg" alt="Everyday Korean Lv.1 cover: Hangul &amp; First Sentences" width="600" height="800" loading="lazy"></div><span class="small">Lv.1</span><h4>Hangul &amp; First Sentences</h4><a class="btn" href="https://dojunkim.gumroad.com/l/everyday-korean-lv1">Free PDF</a></div>
-        <div class="bk"><div class="ph cover"><img src="images/cover-lv2.jpg" alt="Everyday Korean Lv.2 cover: Everyday Expansion" width="600" height="800" loading="lazy"></div><span class="small">Lv.2</span><h4>Everyday Expansion</h4><a class="btn" href="https://dojunkim.gumroad.com/l/everyday-korean-lv2">Free PDF</a></div>
-        <div class="bk"><div class="ph cover"><img src="images/cover-lv3.jpg" alt="Everyday Korean Lv.3 cover: Natural Conversation" width="600" height="800" loading="lazy"></div><span class="small">Lv.3</span><h4>Natural Conversation</h4><a class="btn" href="https://dojunkim.gumroad.com/l/everyday-korean-lv3">Free PDF</a></div>
-        <div class="bk"><div class="ph cover"><img src="images/cover-lv4.jpg" alt="Everyday Korean Lv.4 cover: Sounding Native" width="600" height="800" loading="lazy"></div><span class="small">Lv.4</span><h4>Sounding Native</h4><a class="btn" href="https://dojunkim.gumroad.com/l/everyday-korean-lv4">Free PDF</a></div>
+        <div class="bk"><div class="ph cover"><a href="https://dojunkim.gumroad.com/l/everyday-korean-lv1" aria-label="Download Everyday Korean Lv.1 free PDF"><img src="images/cover-lv1.jpg" alt="Everyday Korean Lv.1 cover: Hangul &amp; First Sentences" width="600" height="800" loading="lazy"></a></div><span class="small">Lv.1</span><h4>Hangul &amp; First Sentences</h4><a class="btn" href="https://dojunkim.gumroad.com/l/everyday-korean-lv1">Free PDF</a></div>
+        <div class="bk"><div class="ph cover"><a href="https://dojunkim.gumroad.com/l/everyday-korean-lv2" aria-label="Download Everyday Korean Lv.2 free PDF"><img src="images/cover-lv2.jpg" alt="Everyday Korean Lv.2 cover: Everyday Expansion" width="600" height="800" loading="lazy"></a></div><span class="small">Lv.2</span><h4>Everyday Expansion</h4><a class="btn" href="https://dojunkim.gumroad.com/l/everyday-korean-lv2">Free PDF</a></div>
+        <div class="bk"><div class="ph cover"><a href="https://dojunkim.gumroad.com/l/everyday-korean-lv3" aria-label="Download Everyday Korean Lv.3 free PDF"><img src="images/cover-lv3.jpg" alt="Everyday Korean Lv.3 cover: Natural Conversation" width="600" height="800" loading="lazy"></a></div><span class="small">Lv.3</span><h4>Natural Conversation</h4><a class="btn" href="https://dojunkim.gumroad.com/l/everyday-korean-lv3">Free PDF</a></div>
+        <div class="bk"><div class="ph cover"><a href="https://dojunkim.gumroad.com/l/everyday-korean-lv4" aria-label="Download Everyday Korean Lv.4 free PDF"><img src="images/cover-lv4.jpg" alt="Everyday Korean Lv.4 cover: Sounding Native" width="600" height="800" loading="lazy"></a></div><span class="small">Lv.4</span><h4>Sounding Native</h4><a class="btn" href="https://dojunkim.gumroad.com/l/everyday-korean-lv4">Free PDF</a></div>
       </div>
       <div class="all">
         <a class="btn" href="https://dojunkim.gumroad.com/l/everyday-korean-all">Download All Four</a>
