@@ -48,6 +48,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--coral);outline-off
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .ph{display:grid;place-items:center;background:rgba(36,72,166,.08);border:0;color:var(--soft);font:14px/1.4 "Gowun Batang",serif;text-align:center;padding:10px;overflow:hidden}
 .ph img{width:100%;height:100%;object-fit:cover}
+.ph:has(img){padding:0;background:none}
 .blue .ph{background:rgba(255,255,255,.14);color:rgba(255,255,255,.85)}
 
 /* header */
@@ -164,7 +165,7 @@ h1{font-size:30px}
         <h1>Speak Korean<br>the way Koreans do.</h1>
       </div>
       <div class="duo">
-        <div class="ph blob"><!-- 프로필 사진 (1:1) --></div>
+        <div class="ph blob"><img src="images/profile.jpg" alt="Dojun smiling" width="720" height="720"></div>
         <div>
           <h4>Hi, I'm Dojun!</h4>
           <h4>I'm Korean, born and raised, and I make short videos about everyday Korean.</h4>
@@ -183,7 +184,7 @@ h1{font-size:30px}
       <h2>Two ways to learn</h2>
       <div class="two">
         <div class="offer">
-          <div class="ph oval"><!-- 수업 사진 (16:10) --></div>
+          <div class="ph oval"><img src="images/beach.jpg" alt="Dojun smiling by the sea" width="840" height="525" loading="lazy"></div>
           <h3>1:1 Korean Class</h3>
           <p>Friendly 50-minute classes on Zoom. Any level, with English help when you need it.</p>
           <a class="btn" href="#lessons">See how classes work</a>
@@ -219,7 +220,7 @@ h1{font-size:30px}
         <h1>1:1 Korean Class</h1>
       </div>
       <div class="duo">
-        <div class="ph oval"><!-- 수업 화면 사진 (16:10) --></div>
+        <div class="ph oval"><img src="images/beach-wide.jpg" alt="Dojun sitting on a rock by the sea" width="840" height="525"></div>
         <div>
           <h4>Want to speak Korean, not just study it?</h4>
           <p>From your first Hangul letter to everyday conversation, each class matches where you are now. You talk about things you care about, and I show you how a Korean would say it.</p>
