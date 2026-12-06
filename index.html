@@ -163,6 +163,11 @@ details p{padding:0 0 20px;color:var(--soft)}
 .details a,details a{color:var(--blue);text-underline-offset:3px}
 @media (max-width:600px){.addr{grid-template-columns:minmax(0,1fr)}.qr{display:none}.kv{grid-template-columns:minmax(0,1fr) auto}.kv span{grid-column:1/-1}}
 
+a.tg{margin-top:18px}
+.hint{margin-top:12px}
+.blue .hint a{color:#fff;text-underline-offset:3px}
+.note a{color:var(--blue);text-underline-offset:3px}
+
 /* footer */
 .foot{padding:52px max(5vw,16px) 40px}
 .foot .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px 56px;align-items:start}
@@ -271,6 +276,8 @@ h1{font-size:30px}
           <h4>Not a class. Just a good conversation.</h4>
           <p>We talk about your week, a show you're watching or anything you're curious about. When a sentence comes out a little off, I show you how a Korean would say it, you try it once, and we keep chatting.</p>
           <p>You pick up a little lesson along the way, without it feeling like one.</p>
+          <div class="btns"><a class="btn" href="https://cal.com/dojunkim/first-lesson">Book a $3 Intro</a></div>
+          <p class="small hint">20 minutes to meet and check your level. <a href="#payment">How to pay</a></p>
         </div>
       </div>
     </div>
@@ -319,7 +326,7 @@ h1{font-size:30px}
         <div class="row"><dt>Hours (KST)</dt><dd>Weekdays 8–10 pm, weekends 10 am–9 pm</dd></div>
         <div class="row"><dt>After each chat</dt><dd>3 expressions from our conversation and notes by email</dd></div>
       </dl>
-      <div class="btns" style="justify-content:center"><a class="btn" href="https://cal.com/dojunkim">Book a $3 Intro</a></div>
+      <div class="btns" style="justify-content:center"><a class="btn" href="https://cal.com/dojunkim/first-lesson">Book a $3 Intro</a></div>
     </div>
   </section>
 
@@ -394,6 +401,8 @@ h1{font-size:30px}
       </div>
       <p class="lead">Book your time first, then pay with whichever option is easiest for you. All prices are in US dollars.</p>
       <div class="pp"><span>Intro &amp; Orientation <b>$3</b></span><span>1 conversation <b>$30</b></span><span>4 conversations <b>$100</b></span></div>
+      <div class="btns" style="justify-content:center"><a class="btn" href="https://cal.com/dojunkim">Book a time</a></div>
+      <p class="small hint">Already booked? Pick how you'd like to pay below.</p>
     </div>
   </section>
 
@@ -407,7 +416,7 @@ h1{font-size:30px}
         <button class="pk" type="button" data-jump="pay-usdc"><b>I use Coinbase, Kraken or Phantom</b><span>USDC on Solana</span></button>
         <button class="pk" type="button" data-jump="pay-usdt"><b>I use another exchange or wallet</b><span>USDT on TRON</span></button>
       </div>
-      <p class="note center small">Not sure? Message me on WhatsApp or Telegram and I'll help you choose.</p>
+      <p class="note center small">Not sure? <a href="https://t.me/dojunkimmm">Message me on Telegram</a> and I'll help you choose.</p>
     </div>
   </section>
 
@@ -417,22 +426,24 @@ h1{font-size:30px}
         <div class="mh"><h3>Wise</h3><span class="tag">Card or bank transfer</span></div>
         <ol class="ms">
           <li>Book your time on <a href="https://cal.com/dojunkim">my calendar</a>.</li>
-          <li>Message me “Wise” on WhatsApp or Telegram.</li>
+          <li>Message me “Wise” on <a href="https://t.me/dojunkimmm">Telegram</a> or WhatsApp.</li>
           <li>I'll send you a Wise payment link for your session.</li>
           <li>Open the link and pay with your card or bank account.</li>
           <li>Send me a screenshot of the payment. Done!</li>
         </ol>
+        <a class="btn tg" href="https://t.me/dojunkimmm">Ask for a Wise link on Telegram</a>
       </article>
 
       <article class="m" id="pay-paypal">
         <div class="mh"><h3>PayPal</h3><span class="tag">PayPal balance or card</span></div>
         <ol class="ms">
           <li>Book your time on <a href="https://cal.com/dojunkim">my calendar</a>.</li>
-          <li>Message me “PayPal” on WhatsApp or Telegram.</li>
+          <li>Message me “PayPal” on <a href="https://t.me/dojunkimmm">Telegram</a> or WhatsApp.</li>
           <li>I'll send you a PayPal payment request.</li>
           <li>Open it and pay with your PayPal balance or card.</li>
           <li>Send me a screenshot of the payment. Done!</li>
         </ol>
+        <a class="btn tg" href="https://t.me/dojunkimmm">Ask for a PayPal request on Telegram</a>
       </article>
 
       <article class="m" id="pay-binance">
@@ -492,7 +503,7 @@ h1{font-size:30px}
     <div class="in">
       <h2 class="center">After you pay</h2>
       <ol class="steps">
-        <li><span class="num">1</span><h4>Send me proof</h4><p>A screenshot, or the transaction ID for crypto, on WhatsApp or Telegram.</p></li>
+        <li><span class="num">1</span><h4>Send me proof</h4><p>A screenshot, or the transaction ID for crypto, on Telegram or WhatsApp.</p><a class="go" href="https://t.me/dojunkimmm">Send it on Telegram</a></li>
         <li><span class="num">2</span><h4>I confirm your spot</h4><p>I'll reply as soon as I see the payment.</p></li>
         <li><span class="num">3</span><h4>Join on Zoom</h4><p>Your Zoom link arrives by email right after booking.</p></li>
       </ol>
