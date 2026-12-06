@@ -102,6 +102,8 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--coral);outline-off
 .checks b{display:block}
 .checks b::before{content:"✓ ";color:var(--coral)}
 .shot{width:100%;aspect-ratio:4/3;border-radius:16px}
+.tr{margin:0}
+.tr figcaption{margin-top:12px;text-align:center}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:36px}
 .three>div{padding:26px;border-radius:18px;background:#fff}
 .three p{margin-top:8px}
@@ -248,6 +250,7 @@ h1{font-size:30px}
       <div>
         <h2>How our conversation goes</h2>
         <ul class="checks">
+          <li><b>Zero Korean? No problem</b>We keep a live translation site open while we talk, so even if you can't speak any Korean yet, you'll always know what's being said.</li>
           <li><b>Chat (30 min)</b>Your week, a show, food, travel, anything. You talk, I listen and ask.</li>
           <li><b>Gentle fixes (15 min)</b>I pick a few sentences from our chat and show you how a Korean would say them. You try again.</li>
           <li><b>Mini lesson (5 min)</b>3 useful expressions from today's talk, and I email you the notes.</li>
@@ -255,7 +258,10 @@ h1{font-size:30px}
           <li><b>No pressure</b>I don't stop you every sentence. Mistakes are welcome, and the conversation keeps flowing.</li>
         </ul>
       </div>
-      <div class="ph shot"><!-- 수업 노트 캡처 (4:3) --></div>
+      <figure class="tr">
+        <div class="ph shot"><img src="images/translator.jpg" alt="A live translator turning 안녕하세요 만나서 반갑습니다 into Hello, nice meeting you" width="900" height="675" loading="lazy"></div>
+        <figcaption class="small">A live translator stays open the whole time we talk.</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -263,7 +269,7 @@ h1{font-size:30px}
     <div class="in">
       <h2 class="center">Any level is welcome</h2>
       <div class="three">
-        <div><h4>Just starting</h4><p>Simple words and short phrases, with lots of English help.</p></div>
+        <div><h4>Just starting</h4><p>Simple words and short phrases, with a live translator open the whole time.</p></div>
         <div><h4>Beginner</h4><p>Everyday topics, with one new pattern picked up from our chat.</p></div>
         <div><h4>Intermediate</h4><p>Your topics, with the natural endings Koreans really use.</p></div>
       </div>
@@ -301,7 +307,7 @@ h1{font-size:30px}
     <div class="in">
       <h2 class="center">FAQ</h2>
       <div class="faq">
-        <details><summary>I'm a total beginner. Is that okay?</summary><p>Yes! We keep it simple, and the chat explains everything in English.</p></details>
+        <details><summary>I'm a total beginner. Is that okay?</summary><p>Yes! We keep it simple, and a live translator stays open the whole time, so you'll always understand what we're saying.</p></details>
         <details><summary>Will you correct my mistakes?</summary><p>Yes, gently. I don't stop you every sentence. I note a few things while we talk and go over them together, so the conversation keeps flowing.</p></details>
         <details><summary>What if I don't understand?</summary><p>I'll slow down, use easier words and type the meaning in the chat. You can always ask in English.</p></details>
         <details><summary>Can I choose what we talk about?</summary><p>Of course. Tell me when you book, or I'll bring a topic.</p></details>
