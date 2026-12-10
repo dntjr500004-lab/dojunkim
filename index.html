@@ -35,6 +35,8 @@ h2{font-size:clamp(28px,3.4vw,40px)}
 h3{font-size:clamp(22px,2.2vw,28px)}
 h4{font-size:21px;font-weight:600}
 p{margin:0}
+p,li,dd,figcaption,summary{text-wrap:pretty}
+.nw{white-space:nowrap}
 a{color:inherit}
 img{max-width:100%;display:block}
 [hidden]{display:none!important}
@@ -48,7 +50,7 @@ img{max-width:100%;display:block}
 .small{font-size:15px;color:var(--soft)}
 .lead{margin-top:14px;max-width:38em}
 .center .lead{margin-inline:auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 28px;border-radius:15px;background:var(--blue);color:#fff;font:500 16px/1.25 "Zilla Slab",serif;text-decoration:none;text-align:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 28px;border-radius:15px;background:var(--blue);color:#fff;font:500 16px/1.25 "Zilla Slab",serif;text-decoration:none;text-align:center;text-wrap:balance}
 .btn:hover{background:var(--blue2)}
 .blue .btn{background:#fff;color:var(--blue)}
 .blue .btn:hover{background:#e7edf8}
@@ -145,7 +147,7 @@ details p{padding:0 0 20px;color:var(--soft)}
 .methods{display:grid;gap:22px;max-width:860px}
 .m{background:#fff;border-radius:20px;padding:clamp(20px,3vw,32px);scroll-margin-top:24px}
 .mh{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-bottom:8px}
-.tag{font-size:14px;font-weight:600;color:var(--blue);background:var(--tint);padding:4px 12px;border-radius:999px}
+.tag{font-size:14px;font-weight:600;line-height:1.35;color:var(--blue);background:var(--tint);padding:4px 12px;border-radius:14px}
 .tag.warn{color:#fff;background:var(--coral)}
 .ms{margin:16px 0 0;padding-left:22px;display:grid;gap:8px}
 .ms a{color:var(--blue);text-underline-offset:3px}
@@ -161,7 +163,15 @@ details p{padding:0 0 20px;color:var(--soft)}
 .good{list-style:none;padding:0;margin:40px auto 0;max-width:760px;display:grid;gap:10px}
 .good li{padding:14px 18px;border-radius:14px;background:var(--tint)}
 .details a,details a{color:var(--blue);text-underline-offset:3px}
-@media (max-width:600px){.addr{grid-template-columns:minmax(0,1fr)}.qr{display:none}.kv{grid-template-columns:minmax(0,1fr) auto}.kv span{grid-column:1/-1}}
+@media (max-width:600px){
+.addr{grid-template-columns:minmax(0,1fr)}.qr{display:none}
+.kv{grid-template-columns:minmax(0,1fr) auto;gap:8px 12px}
+.kv span{grid-column:1;grid-row:1}
+.kv .cp{grid-column:2;grid-row:1;padding:9px 14px}
+.kv code{grid-column:1/-1;grid-row:2;font-size:15px}
+.pp{flex-direction:column;align-items:stretch;width:100%;max-width:320px;margin-inline:auto}
+.pp span{display:flex;justify-content:space-between;gap:12px;text-align:left}
+}
 
 a.tg{margin-top:18px}
 .hint{margin-top:12px}
@@ -189,6 +199,13 @@ a.tg{margin-top:18px}
 .ring{padding:10px 22px}
 h1{font-size:30px}
 .btns .btn{flex:1 1 220px}
+}
+@media (max-width:420px){
+body{font-size:17px}
+h1{font-size:28px}
+.ring{padding:8px 16px}
+.ring svg{left:-4px;width:calc(100% + 8px)}
+.nav{gap:20px}
 }
 @media (prefers-reduced-motion:reduce){summary::after{transition:none}}
 </style>
@@ -243,7 +260,7 @@ h1{font-size:30px}
         <div class="offer">
           <div class="ph oval"><a href="#textbooks" aria-label="See all four free textbooks"><img src="images/books-row.jpg?v=2" alt="The four Everyday Korean textbooks, Lv.1 to Lv.4" width="1008" height="630" loading="lazy"></a></div>
           <h3>Free Textbooks</h3>
-          <p>Four free PDF books, Lv.1 to Lv.4, each with matching 10-minute YouTube lessons.</p>
+          <p>Four free PDF books, Lv.1 to Lv.4, each with matching <span class="nw">10-minute</span> YouTube lessons.</p>
           <a class="btn" href="#textbooks">Browse the free books</a>
         </div>
       </div>
@@ -277,7 +294,7 @@ h1{font-size:30px}
           <p>We talk about your week, a show you're watching or anything you're curious about. When a sentence comes out a little off, I show you how a Korean would say it, you try it once, and we keep chatting.</p>
           <p>You pick up a little lesson along the way, without it feeling like one.</p>
           <div class="btns"><a class="btn" href="https://cal.com/dojunkim/first-lesson">Book a Free Intro</a></div>
-          <p class="small hint">20 minutes to meet and check your level, for free. <a href="#payment">How to pay for lessons</a></p>
+          <p class="small hint">20&nbsp;minutes to meet and check your level, for free. <a class="nw" href="#payment">How to pay for lessons</a></p>
         </div>
       </div>
     </div>
@@ -289,9 +306,9 @@ h1{font-size:30px}
         <h2>How our conversation goes</h2>
         <ul class="checks">
           <li><b>Zero Korean? No problem</b>We keep a live translation site open while we talk, so even if you can't speak any Korean yet, you'll always know what's being said.</li>
-          <li><b>Chat (30 min)</b>Your week, a show, food, travel, anything. You talk, I listen and ask.</li>
-          <li><b>Gentle fixes (15 min)</b>I pick a few sentences from our chat and show you how a Korean would say them. You try again.</li>
-          <li><b>Mini lesson (5 min)</b>3 useful expressions from today's talk, and I email you the notes.</li>
+          <li><b>Chat (30&nbsp;min)</b>Your week, a show, food, travel, anything. You talk, I listen and ask.</li>
+          <li><b>Gentle fixes (15&nbsp;min)</b>I pick a few sentences from our chat and show you how a Korean would say them. You try again.</li>
+          <li><b>Mini lesson (5&nbsp;min)</b>3 useful expressions from today's talk, and I email you the notes.</li>
           <li><b>Slow, simple Korean</b>Answer however you can, even in broken Korean. Any word you miss shows up in the chat in English.</li>
           <li><b>No pressure</b>I don't stop you every sentence. Mistakes are welcome, and the conversation keeps flowing.</li>
         </ul>
@@ -321,9 +338,9 @@ h1{font-size:30px}
       <dl class="details">
         <div class="row"><dt>Level</dt><dd>Any level, from complete beginner to intermediate</dd></div>
         <div class="row"><dt>Format</dt><dd>1:1 conversation on Zoom</dd></div>
-        <div class="row"><dt>Price</dt><dd>Intro &amp; Orientation Free (20 min)<br>1 conversation $25 (50 min)<br>4 conversations $90, $22.50 each, use within 6 weeks</dd></div>
-        <div class="row"><dt>Payment</dt><dd>Wise, PayPal, Binance Pay, or crypto: USDT (TRON) and USDC (Solana). <a href="#payment">See how to pay</a></dd></div>
-        <div class="row"><dt>Hours (KST)</dt><dd>Weekdays 8–10 pm, weekends 10 am–9 pm</dd></div>
+        <div class="row"><dt>Price</dt><dd>Intro &amp; Orientation Free (20&nbsp;min)<br>1 conversation $25 (50&nbsp;min)<br>4 conversations $90, $22.50&nbsp;each, use within 6&nbsp;weeks</dd></div>
+        <div class="row"><dt>Payment</dt><dd>Wise, PayPal, Binance Pay, or crypto: USDT (TRON) and USDC (Solana). <a class="nw" href="#payment">See how to pay</a></dd></div>
+        <div class="row"><dt>Hours (KST)</dt><dd>Weekdays 8–10&nbsp;pm, weekends 10&nbsp;am–9&nbsp;pm</dd></div>
         <div class="row"><dt>After each chat</dt><dd>3 expressions from our conversation and notes by email</dd></div>
       </dl>
       <div class="btns" style="justify-content:center"><a class="btn" href="https://cal.com/dojunkim/first-lesson">Book a Free Intro</a></div>
@@ -351,7 +368,7 @@ h1{font-size:30px}
         <details><summary>Can I choose what we talk about?</summary><p>Of course. Tell me when you book, or I'll bring a topic.</p></details>
         <details><summary>What do I need?</summary><p>Zoom, a stable connection and a microphone. Camera on is nice, but it's up to you.</p></details>
         <details><summary>How do I pay?</summary><p>Wise, PayPal, Binance Pay, USDT or USDC. The <a href="#payment">payment page</a> walks you through each one step by step.</p></details>
-        <details><summary>Can I reschedule?</summary><p>Yes, for free up to 24 hours before your session. After that, the session counts as used. If I cancel, you get it back.</p></details>
+        <details><summary>Can I reschedule?</summary><p>Yes, for free up to 24&nbsp;hours before your session. After that, the session counts as used. If I cancel, you get it back.</p></details>
       </div>
     </div>
   </section>
@@ -386,7 +403,7 @@ h1{font-size:30px}
   <section class="band tint">
     <div class="in center">
       <h3>YouTube lessons</h3>
-      <p class="lead">Full lessons, about 10 minutes each. Lv.1 Hangul, Lv.2 Patterns, Lv.3 Natural, Lv.4 Fluent. The book links are in every video's description.</p>
+      <p class="lead">Full lessons, about 10&nbsp;minutes each. Lv.1&nbsp;Hangul, Lv.2&nbsp;Patterns, Lv.3&nbsp;Natural, Lv.4&nbsp;Fluent. The book links are in every video's description.</p>
       <div class="btns" style="justify-content:center"><a class="btn" href="https://www.youtube.com/@Dojun_Kim">Watch on YouTube</a></div>
     </div>
   </section>
@@ -416,7 +433,7 @@ h1{font-size:30px}
         <button class="pk" type="button" data-jump="pay-usdc"><b>I use Coinbase, Kraken or Phantom</b><span>USDC on Solana</span></button>
         <button class="pk" type="button" data-jump="pay-usdt"><b>I use another exchange or wallet</b><span>USDT on TRON</span></button>
       </div>
-      <p class="note center small">Not sure? <a href="https://t.me/dojunkimmm">Message me on Telegram</a> and I'll help you choose.</p>
+      <p class="note center small">Not sure? <a class="nw" href="https://t.me/dojunkimmm">Message me on Telegram</a> and I'll help you choose.</p>
     </div>
   </section>
 
@@ -453,7 +470,7 @@ h1{font-size:30px}
         <ol class="ms">
           <li>Open the Binance app and tap <b>Pay</b>, then <b>Send</b>.</li>
           <li>Choose <b>Binance ID</b> and paste <b>1218820803</b>.</li>
-          <li>Check that the name shows <b>User-a2dc8</b>.</li>
+          <li>Check that the name shows <b class="nw">User-a2dc8</b>.</li>
           <li>Choose USDT or USDC and enter the price, for example 25.</li>
           <li>Confirm with your Pay PIN, then send me a screenshot.</li>
         </ol>
@@ -472,7 +489,7 @@ h1{font-size:30px}
           <li>In Coinbase, Kraken, Phantom or your wallet, choose <b>Send</b> or <b>Withdraw</b>, then <b>USDC</b>.</li>
           <li>For the network, choose <b>Solana</b>.</li>
           <li>Paste the address above and check the first and last 4 characters.</li>
-          <li>Enter the price, for example 25 USDC. If your app adds a fee, please make sure the full price arrives.</li>
+          <li>Enter the price, for example 25&nbsp;USDC. If your app adds a fee, please make sure the full price arrives.</li>
           <li>Send, then message me a screenshot or the transaction ID (TxID).</li>
         </ol>
         <p class="alert">Please use the <b>Solana</b> network only. Not Ethereum, Base or any other network. Crypto sent on the wrong network can't be recovered.</p>
@@ -491,7 +508,7 @@ h1{font-size:30px}
           <li>In your exchange or wallet, choose <b>Send</b> or <b>Withdraw</b>, then <b>USDT</b>.</li>
           <li>For the network, choose <b>TRON</b>. It may be called TRC20 or TRX.</li>
           <li>Paste the address above and check the first and last 4 characters.</li>
-          <li>Enter the price, for example 25 USDT. If your app adds a fee, please make sure the full price arrives.</li>
+          <li>Enter the price, for example 25&nbsp;USDT. If your app adds a fee, please make sure the full price arrives.</li>
           <li>Send, then message me a screenshot or the transaction ID (TxID).</li>
         </ol>
         <p class="alert">Please use the <b>TRON (TRC20)</b> network only. Not Ethereum (ERC20), BNB Smart Chain (BEP20) or any other network. Crypto sent on the wrong network can't be recovered.</p>
@@ -508,10 +525,10 @@ h1{font-size:30px}
         <li><span class="num">3</span><h4>Join on Zoom</h4><p>Your Zoom link arrives by email right after booking.</p></li>
       </ol>
       <ul class="good">
-        <li><b>Crypto amounts:</b> 1 USDT or 1 USDC is about 1 US dollar, so a $25 session is 25 USDT or 25 USDC.</li>
+        <li><b>Crypto amounts:</b> 1&nbsp;USDT or 1&nbsp;USDC is about 1 US dollar, so a $25 session is 25&nbsp;USDT or 25&nbsp;USDC.</li>
         <li><b>Fees:</b> your bank, PayPal or exchange may add a small fee. Please make sure the full price arrives.</li>
-        <li><b>4-conversation pack:</b> pay $90 once and use the four sessions within 6 weeks.</li>
-        <li><b>Rescheduling:</b> free up to 24 hours before your session.</li>
+        <li><b>4-conversation pack:</b> pay $90 once and use the four sessions within 6&nbsp;weeks.</li>
+        <li><b>Rescheduling:</b> free up to 24&nbsp;hours before your session.</li>
       </ul>
     </div>
   </section>
