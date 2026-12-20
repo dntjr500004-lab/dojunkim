@@ -105,9 +105,9 @@
 - 저작권 걱정 없는 무료 곡 중 차분하고 밝은 곡을 깐다. 매 편 다른 곡을 쓴다(볼륨 흐름은 같게). 예: Kevin MacLeod "Wallpaper" (CC BY 4.0).
 - 매 편 업로드 설명란에 넣을 출처 줄을 보고 때 함께 준다. 예: `Wallpaper by Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 · https://creativecommons.org/licenses/by/4.0/`
 - 크기(목소리 -15.5 LUFS 기준):
-  - 첫 훅 질문(약 0~3.6초) 동안만 -24 LUFS로 잘 들리게.
+  - 첫 훅 질문(약 0~3.6초) 동안만 -28 LUFS로 들리게.
   - 그 뒤 0.6초 안에 -40 LUFS로 빠르게 줄여 아주 약하게 깐다.
-  - DM 마무리 전 약 2초에 걸쳐 -25 LUFS로 다시 키운다.
+  - "Please tell me in the comments"부터 약 2초에 걸쳐 -25 LUFS로 다시 키운다.
   - 끝에서 1.5초 페이드아웃.
 - 볼륨 변화는 오디오 파일에 미리 넣고, CapCut 볼륨은 1.0으로 둔다.
 
@@ -137,10 +137,11 @@
 
 ## 위 제목 · 끝 안내
 - 위 (0초부터 DM 안내 전까지):
-  - "Today's Pattern": 's 앞 띄어쓰기 없음. FFF Oezguer-Guendem Bold, 크기 8.8, 테두리 0.0183, y 0.7957.
-  - 그 왼쪽에 펄럭이는 태극기 아이콘. 1080 너비 기준 중심 (278, 196), 너비 66px. "Today's" 글자와 겹치지 않게.
-  - 패턴 줄: 학교안심 돋보기, 크기 22.2, #A6E8A1, 테두리 0.0083, y 0.659.
-- 끝: "…send me a DM." 말 시작부터 "Want 1:1 Korean lessons?"(민트 #C6FEE9, y 0.558) + "Send me a DM!"(레몬 #FFE45C, y 0.473), Montserrat Bold.
+  - 한 줄 배치: 태극기 + "Today's Pattern" + 패턴. 화면 위쪽 왼편, 예전보다 아래·왼쪽에 둔다. 제목 전체 투명도 0.77.
+  - 태극기: 펄럭이는 아이콘, 너비 66px, "Today's" 글자와 겹치지 않게.
+  - "Today's Pattern": 's 앞 띄어쓰기 없음. FFF Oezguer-Guendem Bold, 크기 8.8, 테두리 0.0183.
+  - 패턴: 그 오른쪽에 '분필' 글꼴, #A6E8A1, 테두리 0.0083.
+- 끝: "…send me a DM." 말 시작부터 "Want 1:1 Korean lessons?"(민트 #C6FEE9, y 0.558) + "Send me a DM!"(레몬 #FFE45C, y 0.473), Copperplate CC-Bd.
 
 ## 썸네일 (별도 이미지)
 - 인물 보정이 적용된 영상 장면(예: CapCut 커버 렌더) 위에 글자를 얹는다. 참고 이미지의 글자 배치만 따른다.
