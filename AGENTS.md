@@ -102,8 +102,8 @@
 - DeepFilterNet → 보정(CLEAR, WARM, SAT 0.25, DEESS 0.3, MIX 0.30) → -15.5 LUFS, 피크 약 -1.3dBFS.
 
 ## BGM
-- 저작권 걱정 없는 무료 곡 중 차분하고 밝은 곡을 깐다. 예: Kevin MacLeod "Wallpaper" (CC BY 4.0).
-- CC BY 곡이면 업로드 설명란에 출처를 넣는다. 예: `Wallpaper by Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 · https://creativecommons.org/licenses/by/4.0/`
+- 저작권 걱정 없는 무료 곡 중 차분하고 밝은 곡을 깐다. 매 편 다른 곡을 쓴다(볼륨 흐름은 같게). 예: Kevin MacLeod "Wallpaper" (CC BY 4.0).
+- 매 편 업로드 설명란에 넣을 출처 줄을 보고 때 함께 준다. 예: `Wallpaper by Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 · https://creativecommons.org/licenses/by/4.0/`
 - 크기(목소리 -15.5 LUFS 기준):
   - 첫 훅 질문(약 0~3.6초) 동안만 -24 LUFS로 잘 들리게.
   - 그 뒤 0.6초 안에 -40 LUFS로 빠르게 줄여 아주 약하게 깐다.
@@ -154,4 +154,5 @@
 
 ## 넘기기 전 검사
 - 초안 검사 0건, 자막 겹침 0건, 말꼬리·첫소리 잘림 0건, 제목·예문·끝 화면을 직접 보고 확인.
-- 보고: 길이·컷 수, 대본과 다르게 말한 곳, 고친 것, "CapCut에서 확인". 짧게.
+- 보고: 길이·컷 수, 대본과 다르게 말한 곳, 고친 것, BGM 곡과 출처 줄, "CapCut에서 확인". 짧게.
+- 내보내기와 틱톡 업로드는 사용자가 직접 한다. 내보낸 파일 폴더: `C:\Users\dtrcw\AppData\Local\CapCut\Videos`
