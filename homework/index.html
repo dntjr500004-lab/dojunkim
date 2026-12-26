@@ -1150,11 +1150,13 @@ const cut=(v,n)=>String(v==null?'':v).slice(0,n);
 const didHw=(sid,w)=>inOrder(S.hw.filter(h=>rcpt(h).includes(sid)&&studentWeek(h,sid)===w));
 function wrongOf(h,s){const x=S.subs[K(h,s)]||{},c=Array.isArray(x.checked)?x.checked:[],m=new Set(Array.isArray(x.miss)?x.miss:[]);
   (h.qs||[]).forEach((q,i)=>{if(c[i]!=null&&!isOk(h,s,i,c[i]))m.add(i)});return [...m].sort((a,b)=>a-b).filter(i=>(h.qs||[])[i])}
-function askFor(t){t=String(t||'');const o=[],p=/았|었|했|갔|봤|왔/.test(t);
+function askFor(t){t=String(t||'');const o=[],p=[...t].some(c=>{const k=c.charCodeAt(0)-0xAC00;return k>=0&&k<11172&&k%28===20&&c!=='있'&&c!=='겠'});
   if(/\?\s*$/.test(t))return ['먼저 대답해 주고, 같은 질문 되묻기'];
   const add=(r,...q)=>{if(r.test(t))o.push(...q)};
+  if(/싶지|고 싶지|기 싫/.test(t))return ['왜 하기 싫어요?','그럼 뭐 하고 싶어요?','언제 그런 기분이 들어요?'];
+  if(/게요[.!~]*$/.test(t))return ['언제 할 거예요?','왜 그렇게 하기로 했어요?'];
   add(/갔|가요|갈 |다녀/,p?'누구랑 갔어요?':'누구랑 가요?',p?'거기서 뭐 했어요?':'거기서 뭐 할 거예요?');
-  add(/먹|마시|마셨|맛있/,p?'맛이 어땠어요?':'어떤 맛을 좋아해요?','자주 먹어요?');
+  add(/먹|마시|마셨|마실|맛있/,p?'맛이 어땠어요?':'어떤 맛을 좋아해요?','자주 먹어요?');
   add(/영화|드라마|책|읽/,'무슨 이야기예요?','왜 재미있었어요?');
   add(/만나|만났|친구/,'친구는 어떤 사람이에요?','둘이 보통 뭐 해요?');
   add(/샀|사고|쇼핑/,'얼마였어요?','왜 그걸 골랐어요?');
@@ -1162,7 +1164,7 @@ function askFor(t){t=String(t||'');const o=[],p=/았|었|했|갔|봤|왔/.test(t
   add(/거예요/,'누구랑 할 거예요?','왜요?');
   add(/좋아/,'왜 좋아해요?','언제부터 좋아했어요?');
   add(/시험|공부|일했|회사/,'어려웠어요?','얼마나 걸렸어요?');
-  add(/날씨|추워|추웠|더워|눈이|비가|겨울|여름/,'거기 날씨는 어때요?','어떤 계절을 좋아해요?');
+  add(/날씨|맑|흐려|추워|추웠|더워|더웠|눈이|비가|겨울|여름/,'거기 날씨는 어때요?','어떤 계절을 좋아해요?');
   o.push(p?'그때 어땠어요?':'왜요?');return [...new Set(o)].slice(0,3)}
 function topicsFrom(sid,w){return didHw(sid,w).filter(h=>!lesson(h)).map(h=>ws(h)?(wrongOf(h,sid).length?h:null):(subAt(h,sid)?h:null)).filter(Boolean).map(h=>({id:uid6(),h:h.id,t:cardTitle(h),memo:'',ok:false}))}
 function quizFrom(sid,w){const o=[];didHw(sid,w).filter(h=>ws(h)&&!lesson(h)).forEach(h=>{const m=wrongOf(h,sid);(h.qs||[]).forEach((q,i)=>{if(h.kind==='vocab'||m.includes(i))o.push({id:uid6(),q:cut(q.q,120),a:cut(String(q.a).split('/')[0].trim(),60),img:h.kind==='vocab'?picFor(q.q):'',r:'',c:'',m:m.includes(i)})})});
